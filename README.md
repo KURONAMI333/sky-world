@@ -19,7 +19,7 @@ The world is generated as islands at three altitudes with empty air between them
 | Middle | ~112–176 | Where you live. Denser, most of the land. |
 | Upper | ~208–244 | Small and rare. Stepping stones near the clouds. |
 
-Villages, ravines, strongholds, and ores all relocate into the island volume — you mine *through* an island instead of *down* to bedrock.
+Villages, strongholds, and ores all relocate into the island volume — you mine *through* an island instead of *down* to bedrock. Caves and ravines carve the islands as well: a cave can split an island into an upper and a lower slab where it passes through, and the lower band is where the ravines cut.
 
 Pairs naturally with bridge mods (YUNG's Bridges), airship mods (Create: Aeronautics), and view-distance mods (Distant Horizons).
 
@@ -29,7 +29,7 @@ All of it is datapack JSON apart from three small Java classes: the mod entry po
 
 1. **`data/sky_world/worldgen/world_preset/sky_world.json`** — the world type shown in the create-world screen, plus `data/sky_world/dimension_type/sky.json`, which names the effects id `sky_world:sky`. That id is registered client-side with vanilla's overworld sky values and a cloud plane at Y 264; another world's dimension type that keeps `minecraft:overworld` keeps vanilla's clouds at Y 192. No vanilla file is replaced.
 2. **`data/sky_world/worldgen/noise_settings/sky.json`** — this world type's own noise settings. Terrain is three `isekai_api:band_density` layers joined with `minecraft:max`; the surface layer is the one-line `isekai_api:vanilla_overworld_surface` delegate, so the grass/sand/badlands/snow rules stay exactly vanilla without copying the 30 KB rule tree.
-3. **`data/sky_world/isekai/worldshape/sky.json`** — the worldshape. It applies only to dimensions using this world type's dimension type (`required_dimension_types`), remaps ores with `isekai_api:column_local` so they follow each island's own top and bottom rather than absolute depth, excludes carvers and the vanilla springs and underground lava lakes that would pour off an island rim, and sets the fog distances.
+3. **`data/sky_world/isekai/worldshape/sky.json`** — the worldshape. It applies only to dimensions using this world type's dimension type (`required_dimension_types`), remaps ores with `isekai_api:column_local` so they follow each island's own top and bottom rather than absolute depth, keeps the vanilla cave and ravine carvers and excludes only the nether one, excludes the vanilla springs and the underground lava lakes that would pour off an island rim, and sets the fog distances. Caves come out dry: aquifers are off and the carvers' lava level sits below the lowest island, so a carved cave holds no water and no lava.
 4. **`data/sky_world/worldgen/{configured,placed}_feature/pond_water.json`** — the water. There is no ocean, so ponds carved into the islands are the whole supply. The worldshape adds them (`additions.features`), so they stay inside this world type.
 Same Isekai primitives any third-party modder gets — Sky World is just one application.
 
