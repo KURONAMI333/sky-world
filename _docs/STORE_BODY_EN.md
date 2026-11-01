@@ -18,7 +18,7 @@ The stronghold is the exception. Strongholds are placed against sea level, which
 
 About twelve blocks under an island's surface the stone turns to deepslate, so the deepslate ores are here too.
 
-There is no ocean. Water comes from ponds dug into the islands, roughly one attempt per twelve chunks, and from springs on the island walls where they face open air, which show up as waterfalls running off the rim. Surface lava lakes appear at vanilla's own rate. That is the whole water supply, so a pond is worth remembering where it is.
+There is no ocean. Water comes from ponds dug into the islands, roughly one attempt per twelve chunks, and from springs on the island walls where they face open air, which show up as waterfalls running off the rim. Surface lava lakes appear at vanilla's own rate. The ocean's other materials moved to the pond banks: a pond's banks are one material — grass, sand or clay — so sand and clay are found by walking a shore, and sugar cane grows only at the water's edge. That is the whole water supply, so a pond is worth remembering where it is.
 
 Clouds sit above the top band rather than cutting through it.
 

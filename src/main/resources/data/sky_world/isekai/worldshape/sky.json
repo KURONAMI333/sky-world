@@ -102,6 +102,10 @@
         "step": "lakes"
       },
       {
+        "feature": "sky_world:sugar_cane_shore",
+        "step": "strongholds"
+      },
+      {
         "feature": "sky_world:spring_water_rim",
         "step": "fluid_springs"
       }
