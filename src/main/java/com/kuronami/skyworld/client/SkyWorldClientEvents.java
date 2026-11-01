@@ -1,7 +1,7 @@
 package com.kuronami.skyworld.client;
 
 import com.kuronami.skyworld.SkyWorld;
-import net.minecraft.world.level.dimension.BuiltinDimensionTypes;
+import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -12,19 +12,24 @@ import net.neoforged.neoforge.client.event.RegisterDimensionSpecialEffectsEvent;
  * class path, so {@link SkyWorldDimensionEffects} (which extends a client-only Minecraft type)
  * is never loaded there.
  *
- * <p>{@code register} overwrites the entry keyed by the effects id, so registering
- * {@link BuiltinDimensionTypes#OVERWORLD_EFFECTS} replaces vanilla's overworld sky rather than
- * adding a new one. That is what Sky World wants — it replaces the overworld. Note the
- * side effect: any other dimension whose {@code dimension_type} points at
- * {@code minecraft:overworld} effects inherits the raised cloud plane too.
+ * <p>The effects id is registered under Sky World's own namespace and is named only by
+ * {@code data/sky_world/dimension_type/sky.json}. Registering it against
+ * {@code minecraft:overworld} instead would move the clouds in every vanilla overworld
+ * dimension as well — including worlds other terrain mods own — which is not what this mod
+ * is for. An id nobody registers falls back to {@code OverworldEffects}, so a broken
+ * registration loses the raised clouds rather than the sky.
  */
 @EventBusSubscriber(modid = SkyWorld.MODID, value = Dist.CLIENT, bus = EventBusSubscriber.Bus.MOD)
 public final class SkyWorldClientEvents {
+
+    /** Matches {@code effects} in {@code data/sky_world/dimension_type/sky.json}. */
+    public static final ResourceLocation SKY_EFFECTS =
+            ResourceLocation.fromNamespaceAndPath(SkyWorld.MODID, "sky");
 
     private SkyWorldClientEvents() {}
 
     @SubscribeEvent
     public static void registerDimensionEffects(RegisterDimensionSpecialEffectsEvent event) {
-        event.register(BuiltinDimensionTypes.OVERWORLD_EFFECTS, new SkyWorldDimensionEffects());
+        event.register(SKY_EFFECTS, new SkyWorldDimensionEffects());
     }
 }

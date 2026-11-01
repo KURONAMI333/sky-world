@@ -198,68 +198,89 @@
               "type": "minecraft:max",
               "argument1": {
                 "type": "isekai_api:band_density",
-                "active_min_y": 30,
-                "active_max_y": 78,
-                "gradient_width": 22,
+                "active_min_y": 32,
+                "active_max_y": 72,
+                "gradient_width": 12,
                 "solidity_bias": -0.06,
                 "noise": {
                   "type": "minecraft:mul",
                   "argument1": {
-                    "type": "isekai_api:blended_noise",
-                    "size_xz": 460,
-                    "size_y": 300
+                    "type": "minecraft:constant",
+                    "argument": 1.0
                   },
                   "argument2": {
-                    "type": "minecraft:y_clamped_gradient",
-                    "from_y": 8,
-                    "from_value": 0.0,
-                    "to_y": 52,
-                    "to_value": 1.0
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "isekai_api:blended_noise",
+                      "size_xz": 460,
+                      "size_y": 300
+                    },
+                    "argument2": {
+                      "type": "minecraft:y_clamped_gradient",
+                      "from_y": 16,
+                      "from_value": 0.0,
+                      "to_y": 44,
+                      "to_value": 1.0
+                    }
                   }
                 }
               },
               "argument2": {
                 "type": "isekai_api:band_density",
-                "active_min_y": 116,
-                "active_max_y": 176,
-                "gradient_width": 26,
+                "active_min_y": 124,
+                "active_max_y": 168,
+                "gradient_width": 12,
                 "solidity_bias": 0.1,
                 "noise": {
                   "type": "minecraft:mul",
                   "argument1": {
-                    "type": "isekai_api:blended_noise",
-                    "size_xz": 300,
-                    "size_y": 200
+                    "type": "minecraft:constant",
+                    "argument": 1.0
                   },
                   "argument2": {
-                    "type": "minecraft:y_clamped_gradient",
-                    "from_y": 90,
-                    "from_value": 0.0,
-                    "to_y": 142,
-                    "to_value": 1.0
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "isekai_api:blended_noise",
+                      "size_xz": 300,
+                      "size_y": 200
+                    },
+                    "argument2": {
+                      "type": "minecraft:y_clamped_gradient",
+                      "from_y": 96,
+                      "from_value": 0.0,
+                      "to_y": 136,
+                      "to_value": 1.0
+                    }
                   }
                 }
               }
             },
             "argument2": {
               "type": "isekai_api:band_density",
-              "active_min_y": 212,
-              "active_max_y": 242,
-              "gradient_width": 14,
+              "active_min_y": 220,
+              "active_max_y": 244,
+              "gradient_width": 10,
               "solidity_bias": -0.24,
               "noise": {
                 "type": "minecraft:mul",
                 "argument1": {
-                  "type": "isekai_api:blended_noise",
-                  "size_xz": 150,
-                  "size_y": 110
+                  "type": "minecraft:constant",
+                  "argument": 1.0
                 },
                 "argument2": {
-                  "type": "minecraft:y_clamped_gradient",
-                  "from_y": 198,
-                  "from_value": 0.0,
-                  "to_y": 226,
-                  "to_value": 1.0
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "isekai_api:blended_noise",
+                    "size_xz": 150,
+                    "size_y": 110
+                  },
+                  "argument2": {
+                    "type": "minecraft:y_clamped_gradient",
+                    "from_y": 204,
+                    "from_value": 0.0,
+                    "to_y": 228,
+                    "to_value": 1.0
+                  }
                 }
               }
             }

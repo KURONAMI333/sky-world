@@ -4,6 +4,36 @@ All notable changes to Sky World follow this file. Format roughly follows
 [Keep a Changelog](https://keepachangelog.com/); versions before 1.0.0 were
 development-only and not released.
 
+## [3.0.0]
+
+Requires Isekai API 3.0.0.
+
+### Changed
+- **The world is now a world type, not an overworld replacement.** Create a new
+  world with the vanilla world untouched, then pick **Sky World** in the world
+  type list. Every vanilla file override is gone (`noise_settings/overworld` and
+  the `placed_feature` files), so Sky World no longer fights other terrain mods
+  over the same files. Worlds made by an earlier version keep their explored
+  chunks but generate vanilla terrain in unvisited areas, so the boundary is a
+  visible seam — play an old save on the version that created it.
+- The worldshape applies only to dimensions using the Sky World dimension type
+  (`required_dimension_types`), so other dimensions in the same save are left
+  alone.
+- Bands retuned and measured on generated terrain: lower Y 32-72, middle Y
+  124-168, upper Y 220-244 (feathered by the band ramp), so roughly 32 blocks of
+  open void separate each pair. Solidity bias -0.06 / +0.10 / -0.24.
+- Sky color and fog now come from the worldshape (`client_atmosphere`).
+
+### Fixed
+- Clouds sit above the top island band again, at Y 264. 1.21.1's dimension type
+  has no cloud-height field, so the 3.0.0 dimension type silently lost the plane
+  and vanilla's clouds cut through the islands at Y 192. The height is back as a
+  client-side effect registered on Sky World's own effects id
+  (`sky_world:sky`), which only its own dimension type names — vanilla overworld
+  dimensions and other mods' worlds keep their clouds where they were.
+- The water ponds are added by the worldshape instead of a biome modifier on
+  `#minecraft:is_overworld`, so they no longer appear in vanilla worlds.
+
 ## [2.1.0]
 
 Requires Isekai API 2.2.0.

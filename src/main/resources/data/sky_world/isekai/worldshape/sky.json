@@ -1,13 +1,18 @@
 {
-  "dimension": "minecraft:overworld",
+  "dimension": {
+    "dimension": "minecraft:overworld",
+    "required_dimension_types": [
+      "sky_world:sky"
+    ]
+  },
   "playable_range": {
-    "min_y": 8,
+    "min_y": 24,
     "max_y": 256,
     "distribution": "uniform"
   },
   "surface_anchor": {
     "type": "isekai_api:fixed_y",
-    "y": 140
+    "y": 150
   },
   "ore_strategy": {
     "type": "isekai_api:column_local",
@@ -90,9 +95,18 @@
     ],
     "mob_spawns": []
   },
+  "additions": {
+    "features": [
+      {
+        "feature": "sky_world:pond_water",
+        "step": "lakes"
+      }
+    ]
+  },
   "client_atmosphere": {
-    "fog_near_distance": 64.0,
-    "fog_far_distance": 256.0
+    "fog_near_distance": 32.0,
+    "fog_far_distance": 160.0,
+    "sky_color": 10471167
   },
   "priority": 100
 }

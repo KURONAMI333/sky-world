@@ -59,6 +59,10 @@ configurations {
 }
 
 repositories {
+    // Local publishes of an unreleased Isekai API (mavenLocal is checked first).
+    mavenLocal {
+        content { includeGroup 'com.kuronami.isekaiapi' }
+    }
     // Isekai API is published to the raw-URL maven on its repo's `maven` branch, so this
     // repo builds standalone — no sibling checkout required.
     maven {

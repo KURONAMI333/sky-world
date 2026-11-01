@@ -16,15 +16,18 @@ import net.neoforged.api.distmarker.OnlyIn;
  *
  * <p>{@link #CLOUD_LEVEL} sits above the top band's ceiling, so the highest islands sit under the
  * cloud sheet instead of through it. The band ceilings live in
- * {@code data/minecraft/worldgen/noise_settings/overworld.json} and are edited independently, so
- * {@code tools/check_fluid_policy.py} asserts this constant stays above the highest
- * {@code active_max_y}. The two alternatives, should the in-game look call for them, are a
- * single-constant edit here:
+ * {@code data/sky_world/worldgen/noise_settings/sky.json} and are edited independently, so the
+ * constant has to be raised whenever {@code active_max_y} goes past it. The two alternatives,
+ * should the in-game look call for them, are a single-constant edit here:
  * <ul>
  *   <li>cloud sea <em>below</em> the world (covers the void when looking down): {@code 40.0F}</li>
  *   <li>no clouds at all (what {@code EndEffects} does): {@code Float.NaN}</li>
  * </ul>
  * There is deliberately no config entry — the shipped value is the product.
+ *
+ * <p>This is registered against the effects id {@code sky_world:sky}, which only the Sky World
+ * dimension type names. Vanilla overworld dimensions keep {@code minecraft:overworld} and its
+ * cloud plane at 192, so installing the mod does not move the clouds in other worlds.
  */
 @OnlyIn(Dist.CLIENT)
 public final class SkyWorldDimensionEffects extends DimensionSpecialEffects {
