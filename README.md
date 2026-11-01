@@ -19,7 +19,7 @@ The world is generated as islands at three altitudes with empty air between them
 | Middle | ~112–176 | Where you live. Denser, most of the land. |
 | Upper | ~208–244 | Small and rare. Stepping stones near the clouds. |
 
-Villages and ores relocate into the island volume — you mine *through* an island instead of *down* to bedrock. The stronghold is the exception: strongholds are placed against the world's sea level, which is at the bottom here, so they come out as rock masses buried in the void at Y −62 to −40, about 180 blocks below the lowest islands. Eyes of ender still point at them; getting there is a long deliberate descent. Caves and ravines carve the islands as well: a cave can split an island into an upper and a lower slab where it passes through, and the lower band is where the ravines cut.
+Villages and ores relocate into the island volume — you mine *through* an island instead of *down* to bedrock. The stronghold is the exception: strongholds are placed against the world's sea level, which is at the bottom here, so they come out as rock masses buried in the void at Y −62 to −40, far below the islands. Eyes of ender still point at them; getting there is a long deliberate descent. Caves and ravines carve the islands as well: a cave can split an island into an upper and a lower slab where it passes through, and the lower band is where the ravines cut.
 
 Pairs naturally with bridge mods (YUNG's Bridges), airship mods (Create: Aeronautics), and view-distance mods (Distant Horizons).
 

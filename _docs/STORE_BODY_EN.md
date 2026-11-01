@@ -14,7 +14,7 @@ Between the bands is empty air, so the layers read as separate levels of the wor
 
 Ores follow each island's own top and bottom instead of absolute depth, so coal sits just under the grass of whatever island you are standing on and diamond sits near its underside. Where islands stack, each one is filled on its own terms, so the island under the one you landed on is not hollow. Villages and the rest of the surface structures are placed against the island volume the same way, and mobs follow the terrain. Nothing generates at the old Y values, because there is nothing there.
 
-The stronghold is the exception. Strongholds are placed against sea level, which sits at the bottom of this world, so they come out as rock masses buried in the void around Y −62 to −40, roughly 180 blocks below the lowest islands. Eyes of ender lead to them, but you have to descend to reach them.
+The stronghold is the exception. Strongholds are placed against sea level, which sits at the bottom of this world, so they come out as rock masses buried in the void around Y −62 to −40, far below the islands. Eyes of ender lead to them, but you have to descend to reach them.
 
 About twelve blocks under an island's surface the stone turns to deepslate, so the deepslate ores are here too.
 
