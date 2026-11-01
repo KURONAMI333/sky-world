@@ -1,0 +1,66 @@
+{
+  "feature": "minecraft:spring_water",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 32
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "weight": 4,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": {
+                "absolute": 32
+              },
+              "max_inclusive": {
+                "absolute": 72
+              }
+            }
+          },
+          {
+            "weight": 4,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": {
+                "absolute": 124
+              },
+              "max_inclusive": {
+                "absolute": 168
+              }
+            }
+          },
+          {
+            "weight": 2,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": {
+                "absolute": 220
+              },
+              "max_inclusive": {
+                "absolute": 244
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "isekai_api:slope_filter",
+      "min_slope": 0.9,
+      "max_slope": 1.0,
+      "sample_radius": 2,
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
