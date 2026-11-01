@@ -65,6 +65,9 @@
     },
     "minecraft:ancient_city": {
       "type": "isekai_api:never"
+    },
+    "minecraft:stronghold": {
+      "type": "isekai_api:always"
     }
   },
   "applies_to": {
