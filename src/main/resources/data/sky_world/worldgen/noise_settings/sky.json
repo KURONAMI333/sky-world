@@ -201,19 +201,21 @@
                 "active_min_y": 32,
                 "active_max_y": 72,
                 "gradient_width": 12,
-                "solidity_bias": -0.06,
+                "solidity_bias": 0.0,
                 "noise": {
-                  "type": "minecraft:mul",
+                  "type": "minecraft:add",
                   "argument1": {
                     "type": "minecraft:constant",
-                    "argument": 1.0
+                    "argument": -0.001
                   },
                   "argument2": {
                     "type": "minecraft:mul",
                     "argument1": {
-                      "type": "isekai_api:blended_noise",
-                      "size_xz": 460,
-                      "size_y": 300
+                      "type": "isekai_api:scale_coord",
+                      "sx": 1.5333333333333334,
+                      "sy": 1.0,
+                      "sz": 1.5333333333333334,
+                      "f": "sky_world:island_field"
                     },
                     "argument2": {
                       "type": "minecraft:y_clamped_gradient",
@@ -230,19 +232,21 @@
                 "active_min_y": 124,
                 "active_max_y": 168,
                 "gradient_width": 12,
-                "solidity_bias": 0.1,
+                "solidity_bias": 0.0,
                 "noise": {
-                  "type": "minecraft:mul",
+                  "type": "minecraft:add",
                   "argument1": {
                     "type": "minecraft:constant",
-                    "argument": 1.0
+                    "argument": 0.149
                   },
                   "argument2": {
                     "type": "minecraft:mul",
                     "argument1": {
-                      "type": "isekai_api:blended_noise",
-                      "size_xz": 300,
-                      "size_y": 200
+                      "type": "isekai_api:translate",
+                      "dx": 192.0,
+                      "dy": 94.0,
+                      "dz": 0.0,
+                      "f": "sky_world:island_field"
                     },
                     "argument2": {
                       "type": "minecraft:y_clamped_gradient",
@@ -260,19 +264,27 @@
               "active_min_y": 220,
               "active_max_y": 244,
               "gradient_width": 10,
-              "solidity_bias": -0.24,
+              "solidity_bias": 0.0,
               "noise": {
-                "type": "minecraft:mul",
+                "type": "minecraft:add",
                 "argument1": {
                   "type": "minecraft:constant",
-                  "argument": 1.0
+                  "argument": -0.1313
                 },
                 "argument2": {
                   "type": "minecraft:mul",
                   "argument1": {
-                    "type": "isekai_api:blended_noise",
-                    "size_xz": 150,
-                    "size_y": 110
+                    "type": "isekai_api:translate",
+                    "dx": 96.0,
+                    "dy": 180.0,
+                    "dz": 166.2768768,
+                    "f": {
+                      "type": "isekai_api:scale_coord",
+                      "sx": 0.5,
+                      "sy": 1.0,
+                      "sz": 0.5,
+                      "f": "sky_world:island_field"
+                    }
                   },
                   "argument2": {
                     "type": "minecraft:y_clamped_gradient",
