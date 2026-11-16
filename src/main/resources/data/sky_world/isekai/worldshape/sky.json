@@ -108,6 +108,18 @@
       {
         "feature": "sky_world:spring_water_rim",
         "step": "fluid_springs"
+      },
+      {
+        "feature": "sky_world:island_stalactite",
+        "step": "underground_decoration"
+      },
+      {
+        "feature": "sky_world:island_underside_moss",
+        "step": "vegetal_decoration"
+      },
+      {
+        "feature": "sky_world:island_vines",
+        "step": "vegetal_decoration"
       }
     ]
   },

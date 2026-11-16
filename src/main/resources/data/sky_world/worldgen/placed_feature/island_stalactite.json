@@ -1,0 +1,22 @@
+{
+  "feature": "sky_world:island_stalactite",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:world_floor"
+      },
+      "offset": 0
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

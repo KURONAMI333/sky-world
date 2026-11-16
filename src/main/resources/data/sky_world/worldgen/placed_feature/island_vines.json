@@ -1,0 +1,26 @@
+{
+  "feature": "sky_world:island_vines",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3,
+        "max_inclusive": 7
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "isekai_api:surface_relative",
+      "anchor": {
+        "type": "isekai_api:world_floor"
+      },
+      "offset": 0
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

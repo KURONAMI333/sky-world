@@ -8,6 +8,11 @@ development-only and not released.
 
 Requires Isekai API 3.0.0.
 
+### Added
+- **The underside of the islands now has a floor of its own.** Mossy growths,
+  hanging cave vines and stalactites grow down from the bottom of every band, so
+  flying or falling under an island shows something other than bare stone.
+
 ### Changed
 - **The world is now a world type, not an overworld replacement.** Create a new
   world with the vanilla world untouched, then pick **Sky World** in the world
