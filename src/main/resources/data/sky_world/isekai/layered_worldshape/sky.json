@@ -1,0 +1,431 @@
+{
+  "dimension": "minecraft:overworld",
+  "layers": [
+    {
+      "y_range": {
+        "min_y": -64,
+        "max_y": 96,
+        "distribution": "uniform"
+      },
+      "descriptor": {
+        "dimension": {
+          "dimension": "minecraft:overworld",
+          "required_dimension_types": [
+            "sky_world:sky"
+          ]
+        },
+        "playable_range": {
+          "min_y": 24,
+          "max_y": 256,
+          "distribution": "uniform"
+        },
+        "surface_anchor": {
+          "type": "isekai_api:fixed_y",
+          "y": 150
+        },
+        "ore_strategy": {
+          "type": "isekai_api:column_local",
+          "top": {
+            "type": "isekai_api:world_surface"
+          },
+          "bottom": {
+            "type": "isekai_api:world_floor"
+          },
+          "scale": "proportional"
+        },
+        "structure_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "mob_spawn_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "default_structure_predicate": {
+          "type": "isekai_api:and",
+          "all": [
+            {
+              "type": "isekai_api:y_in_range",
+              "min": 28,
+              "max": 246
+            },
+            {
+              "type": "isekai_api:solid_floor",
+              "min_clearance": 2
+            }
+          ]
+        },
+        "structure_predicates": {
+          "minecraft:monument": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck_beached": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:buried_treasure": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_cold": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_warm": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ancient_city": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:stronghold": {
+            "type": "isekai_api:always"
+          }
+        },
+        "applies_to": {
+          "tags": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "exclusions": {
+          "carvers": [
+            "minecraft:nether_cave"
+          ],
+          "structures": [],
+          "features": [
+            "minecraft:spring_water",
+            "minecraft:spring_lava",
+            "minecraft:spring_lava_frozen",
+            "minecraft:spring_open",
+            "minecraft:spring_closed",
+            "minecraft:spring_closed_double",
+            "minecraft:spring_delta",
+            "minecraft:lake_lava_underground",
+            "minecraft:iceberg_blue",
+            "minecraft:iceberg_packed",
+            "minecraft:blue_ice"
+          ],
+          "mob_spawns": []
+        },
+        "additions": {
+          "features": [
+            {
+              "feature": "sky_world:pond_water",
+              "step": "lakes"
+            },
+            {
+              "feature": "sky_world:sugar_cane_shore",
+              "step": "strongholds"
+            },
+            {
+              "feature": "sky_world:spring_water_rim",
+              "step": "fluid_springs"
+            },
+            {
+              "feature": "sky_world:island_stalactite",
+              "step": "underground_decoration"
+            },
+            {
+              "feature": "sky_world:island_underside_moss",
+              "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:island_vines",
+              "step": "vegetal_decoration"
+            }
+          ]
+        },
+        "client_atmosphere": {
+          "fog_near_distance": 24.0,
+          "fog_far_distance": 120.0,
+          "sky_color": 9417956
+        },
+        "priority": 100
+      },
+      "transition": {
+        "type": "isekai_api:hard"
+      }
+    },
+    {
+      "y_range": {
+        "min_y": 96,
+        "max_y": 192,
+        "distribution": "uniform"
+      },
+      "descriptor": {
+        "dimension": {
+          "dimension": "minecraft:overworld",
+          "required_dimension_types": [
+            "sky_world:sky"
+          ]
+        },
+        "playable_range": {
+          "min_y": 24,
+          "max_y": 256,
+          "distribution": "uniform"
+        },
+        "surface_anchor": {
+          "type": "isekai_api:fixed_y",
+          "y": 150
+        },
+        "ore_strategy": {
+          "type": "isekai_api:column_local",
+          "top": {
+            "type": "isekai_api:world_surface"
+          },
+          "bottom": {
+            "type": "isekai_api:world_floor"
+          },
+          "scale": "proportional"
+        },
+        "structure_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "mob_spawn_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "default_structure_predicate": {
+          "type": "isekai_api:and",
+          "all": [
+            {
+              "type": "isekai_api:y_in_range",
+              "min": 28,
+              "max": 246
+            },
+            {
+              "type": "isekai_api:solid_floor",
+              "min_clearance": 2
+            }
+          ]
+        },
+        "structure_predicates": {
+          "minecraft:monument": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck_beached": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:buried_treasure": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_cold": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_warm": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ancient_city": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:stronghold": {
+            "type": "isekai_api:always"
+          }
+        },
+        "applies_to": {
+          "tags": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "exclusions": {
+          "carvers": [
+            "minecraft:nether_cave"
+          ],
+          "structures": [],
+          "features": [
+            "minecraft:spring_water",
+            "minecraft:spring_lava",
+            "minecraft:spring_lava_frozen",
+            "minecraft:spring_open",
+            "minecraft:spring_closed",
+            "minecraft:spring_closed_double",
+            "minecraft:spring_delta",
+            "minecraft:lake_lava_underground",
+            "minecraft:iceberg_blue",
+            "minecraft:iceberg_packed",
+            "minecraft:blue_ice"
+          ],
+          "mob_spawns": []
+        },
+        "additions": {
+          "features": [
+            {
+              "feature": "sky_world:pond_water",
+              "step": "lakes"
+            },
+            {
+              "feature": "sky_world:sugar_cane_shore",
+              "step": "strongholds"
+            },
+            {
+              "feature": "sky_world:spring_water_rim",
+              "step": "fluid_springs"
+            },
+            {
+              "feature": "sky_world:island_stalactite",
+              "step": "underground_decoration"
+            },
+            {
+              "feature": "sky_world:island_underside_moss",
+              "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:island_vines",
+              "step": "vegetal_decoration"
+            }
+          ]
+        },
+        "client_atmosphere": {
+          "fog_near_distance": 32.0,
+          "fog_far_distance": 160.0,
+          "sky_color": 10471167
+        },
+        "priority": 100
+      },
+      "transition": {
+        "type": "isekai_api:hard"
+      }
+    },
+    {
+      "y_range": {
+        "min_y": 192,
+        "max_y": 320,
+        "distribution": "uniform"
+      },
+      "descriptor": {
+        "dimension": {
+          "dimension": "minecraft:overworld",
+          "required_dimension_types": [
+            "sky_world:sky"
+          ]
+        },
+        "playable_range": {
+          "min_y": 24,
+          "max_y": 256,
+          "distribution": "uniform"
+        },
+        "surface_anchor": {
+          "type": "isekai_api:fixed_y",
+          "y": 150
+        },
+        "ore_strategy": {
+          "type": "isekai_api:column_local",
+          "top": {
+            "type": "isekai_api:world_surface"
+          },
+          "bottom": {
+            "type": "isekai_api:world_floor"
+          },
+          "scale": "proportional"
+        },
+        "structure_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "mob_spawn_strategy": {
+          "type": "isekai_api:identity"
+        },
+        "default_structure_predicate": {
+          "type": "isekai_api:and",
+          "all": [
+            {
+              "type": "isekai_api:y_in_range",
+              "min": 28,
+              "max": 246
+            },
+            {
+              "type": "isekai_api:solid_floor",
+              "min_clearance": 2
+            }
+          ]
+        },
+        "structure_predicates": {
+          "minecraft:monument": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck_beached": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:shipwreck": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:buried_treasure": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_cold": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ocean_ruin_warm": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:ancient_city": {
+            "type": "isekai_api:never"
+          },
+          "minecraft:stronghold": {
+            "type": "isekai_api:always"
+          }
+        },
+        "applies_to": {
+          "tags": [
+            "#minecraft:is_overworld"
+          ]
+        },
+        "exclusions": {
+          "carvers": [
+            "minecraft:nether_cave"
+          ],
+          "structures": [],
+          "features": [
+            "minecraft:spring_water",
+            "minecraft:spring_lava",
+            "minecraft:spring_lava_frozen",
+            "minecraft:spring_open",
+            "minecraft:spring_closed",
+            "minecraft:spring_closed_double",
+            "minecraft:spring_delta",
+            "minecraft:lake_lava_underground",
+            "minecraft:iceberg_blue",
+            "minecraft:iceberg_packed",
+            "minecraft:blue_ice"
+          ],
+          "mob_spawns": []
+        },
+        "additions": {
+          "features": [
+            {
+              "feature": "sky_world:pond_water",
+              "step": "lakes"
+            },
+            {
+              "feature": "sky_world:sugar_cane_shore",
+              "step": "strongholds"
+            },
+            {
+              "feature": "sky_world:spring_water_rim",
+              "step": "fluid_springs"
+            },
+            {
+              "feature": "sky_world:island_stalactite",
+              "step": "underground_decoration"
+            },
+            {
+              "feature": "sky_world:island_underside_moss",
+              "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:island_vines",
+              "step": "vegetal_decoration"
+            }
+          ]
+        },
+        "client_atmosphere": {
+          "fog_near_distance": 44.0,
+          "fog_far_distance": 224.0,
+          "sky_color": 12573183
+        },
+        "priority": 100
+      },
+      "transition": {
+        "type": "isekai_api:hard"
+      }
+    }
+  ]
+}

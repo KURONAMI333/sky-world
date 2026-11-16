@@ -28,6 +28,9 @@ Requires Isekai API 3.0.0.
   124-168, upper Y 220-244 (feathered by the band ramp), so roughly 32 blocks of
   open void separate each pair. Solidity bias -0.06 / +0.10 / -0.24.
 - Sky color and fog now come from the worldshape (`client_atmosphere`).
+- **The air changes as you climb.** Fog is shortest and the blue deepest on the
+  lowest band, clearest in the middle band, and palest up top, so rising through
+  the islands reads as moving through layers instead of one flat sky.
 
 ### Fixed
 - Clouds sit above the top island band again, at Y 264. 1.21.1's dimension type
