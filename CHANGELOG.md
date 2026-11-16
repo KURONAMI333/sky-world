@@ -9,6 +9,9 @@ development-only and not released.
 Requires Isekai API 3.0.0.
 
 ### Added
+- **The islands have a tree of their own.** Pale stripped-birch trunks carry
+  tight birch canopies on island ground, mostly over the middle band, so the
+  surface reads as open woodland instead of bare grass.
 - **The underside of the islands now has a floor of its own.** Mossy growths,
   hanging cave vines and stalactites grow down from the bottom of every band, so
   flying or falling under an island shows something other than bare stone.

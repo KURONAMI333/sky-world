@@ -129,6 +129,10 @@
             {
               "feature": "sky_world:island_vines",
               "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:sky_grove",
+              "step": "vegetal_decoration"
             }
           ]
         },
@@ -271,6 +275,10 @@
             {
               "feature": "sky_world:island_vines",
               "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:sky_grove",
+              "step": "vegetal_decoration"
             }
           ]
         },
@@ -412,6 +420,10 @@
             },
             {
               "feature": "sky_world:island_vines",
+              "step": "vegetal_decoration"
+            },
+            {
+              "feature": "sky_world:sky_grove",
               "step": "vegetal_decoration"
             }
           ]
