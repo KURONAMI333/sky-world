@@ -15,6 +15,10 @@ Requires Isekai API 3.0.0.
 - **The underside of the islands now has a floor of its own.** Mossy growths,
   hanging cave vines and stalactites grow down from the bottom of every band, so
   flying or falling under an island shows something other than bare stone.
+- **Ruined stone gates stand on the island surfaces.** Broken two-pillar gates
+  of cracked and mossy stone bricks, with rubble around the base, mark a spot
+  every few hundred blocks so a long flight has something built to find. They
+  only generate in Sky World dimensions.
 
 ### Changed
 - **The world is now a world type, not an overworld replacement.** Create a new

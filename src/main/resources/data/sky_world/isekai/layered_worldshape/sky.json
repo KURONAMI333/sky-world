@@ -111,6 +111,10 @@
               "step": "lakes"
             },
             {
+              "feature": "sky_world:sky_landmark",
+              "step": "surface_structures"
+            },
+            {
               "feature": "sky_world:sugar_cane_shore",
               "step": "strongholds"
             },
@@ -257,6 +261,10 @@
               "step": "lakes"
             },
             {
+              "feature": "sky_world:sky_landmark",
+              "step": "surface_structures"
+            },
+            {
               "feature": "sky_world:sugar_cane_shore",
               "step": "strongholds"
             },
@@ -401,6 +409,10 @@
             {
               "feature": "sky_world:pond_water",
               "step": "lakes"
+            },
+            {
+              "feature": "sky_world:sky_landmark",
+              "step": "surface_structures"
             },
             {
               "feature": "sky_world:sugar_cane_shore",
