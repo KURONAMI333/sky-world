@@ -48,8 +48,6 @@ Requires Isekai API 3.0.0.
   dimensions and other mods' worlds keep their clouds where they were.
 - The water ponds are added by the worldshape instead of a biome modifier on
   `#minecraft:is_overworld`, so they no longer appear in vanilla worlds.
-- Ruined gates settle on the ground instead of perching on treetops when one
-  generates under a canopy.
 
 ## [2.1.0]
 
