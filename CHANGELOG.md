@@ -4,7 +4,7 @@ All notable changes to Sky World follow this file. Format roughly follows
 [Keep a Changelog](https://keepachangelog.com/); versions before 1.0.0 were
 development-only and not released.
 
-## [3.0.0]
+## [3.0.0] — 2026-12-07
 
 Requires Isekai API 3.0.0.
 
